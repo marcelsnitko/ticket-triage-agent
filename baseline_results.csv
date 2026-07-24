@@ -1,0 +1,101 @@
+ticket_id,input_tokens,output_tokens,predicted,actual,correct,reason,raw_output
+TICK001,114,44,simple,simple,True,This is a straightforward password reset request with clear instructions and no additional complications or emotional indicators.,"```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward password reset request with clear instructions and no additional complications or emotional indicators.""
+}
+```"
+TICK002,122,50,simple,simple,True,This is a straightforward order status inquiry with a specific order number that can be handled with a routine tracking lookup and response.,"```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward order status inquiry with a specific order number that can be handled with a routine tracking lookup and response.""
+}
+```"
+TICK003,112,53,simple,simple,True,"This is a straightforward request for cancellation instructions with no signs of frustration, multiple issues, or complications that would require careful review.","```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward request for cancellation instructions with no signs of frustration, multiple issues, or complications that would require careful review.""
+}
+```"
+TICK004,112,46,simple,simple,True,This is a straightforward informational request about return policy that can be answered with standard policy information without requiring judgment or escalation.,"{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward informational request about return policy that can be answered with standard policy information without requiring judgment or escalation.""
+}"
+TICK005,117,45,simple,simple,True,This is a straightforward account update request with clear instructions and no signs of frustration or complications.,"```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward account update request with clear instructions and no signs of frustration or complications.""
+}
+```"
+TICK006,119,63,simple,simple,True,"This is a straightforward technical issue with a coupon code that can be resolved through standard troubleshooting steps like verifying the code validity, expiration date, and usage terms.","```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward technical issue with a coupon code that can be resolved through standard troubleshooting steps like verifying the code validity, expiration date, and usage terms.""
+}
+```"
+TICK007,106,46,simple,simple,True,This is a straightforward factual question about shipping policies that can be answered with standard company information without requiring judgment or escalation.,"{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward factual question about shipping policies that can be answered with standard company information without requiring judgment or escalation.""
+}"
+TICK008,117,55,simple,simple,True,"This is a straightforward request to update a shipping address on an unshipped order, which is a routine customer service task with clear action needed.","```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward request to update a shipping address on an unshipped order, which is a routine customer service task with clear action needed.""
+}
+```"
+TICK009,112,42,simple,simple,True,This is a straightforward account unlock request with a clear cause and standard resolution process.,"```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward account unlock request with a clear cause and standard resolution process.""
+}
+```"
+TICK010,118,53,simple,simple,True,This is a straightforward request for an invoice copy with a clear order number and valid business purpose that can be handled with a routine response.,"```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward request for an invoice copy with a clear order number and valid business purpose that can be handled with a routine response.""
+}
+```"
+TICK011,112,46,simple,simple,True,This is a straightforward inventory inquiry about a specific product that can be answered with standard stock check procedures.,"```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward inventory inquiry about a specific product that can be answered with standard stock check procedures.""
+}
+```"
+TICK012,127,55,simple,simple,True,This is a straightforward billing discrepancy inquiry with clear details that can be resolved through routine verification of the order and refund processing if needed.,"```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward billing discrepancy inquiry with clear details that can be resolved through routine verification of the order and refund processing if needed.""
+}
+```"
+TICK013,121,47,simple,simple,True,"This is a straightforward damaged item report with a clear, reasonable request for replacement that can be handled with standard return/exchange procedures.","{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward damaged item report with a clear, reasonable request for replacement that can be handled with standard return/exchange procedures.""
+}"
+TICK014,122,52,simple,simple,True,This is a straightforward billing inquiry about an unexpected charge after cancellation that can be resolved with standard account verification and refund procedures.,"```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward billing inquiry about an unexpected charge after cancellation that can be resolved with standard account verification and refund procedures.""
+}
+```"
+TICK015,119,53,simple,simple,True,This is a straightforward missing item report with clear details (order number provided) that can be resolved through standard replacement or refund procedures.,"```json
+{
+  ""classification"": ""simple"",
+  ""reason"": ""This is a straightforward missing item report with clear details (order number provided) that can be resolved through standard replacement or refund procedures.""
+}
+```"
+TICK016,167,63,complex,complex,True,"This ticket involves multiple escalating issues including repeated contact attempts, a delayed refund, potential chargeback threat, and expressed customer frustration that requires careful handling to prevent further escalation.","```json
+{
+  ""classification"": ""complex"",
+  ""reason"": ""This ticket involves multiple escalating issues including repeated contact attempts, a delayed refund, potential chargeback threat, and expressed customer frustration that requires careful handling to prevent further escalation.""
+}
+```"
+TICK017,150,53,complex,complex,True,"This ticket involves multiple distinct issues (wrong size, duplicate charge, technical support problems), shows customer frustration, and requires coordination across different departments to resolve all problems.","{
+  ""classification"": ""complex"",
+  ""reason"": ""This ticket involves multiple distinct issues (wrong size, duplicate charge, technical support problems), shows customer frustration, and requires coordination across different departments to resolve all problems.""
+}"
+TICK018,155,67,complex,complex,True,"This ticket involves threat of legal action, mentions repeated billing issues with unauthorized charges, implies previous unsuccessful support interactions, and explicitly requests escalation - all requiring immediate senior review and careful handling to avoid further escalation.","```json
+{
+  ""classification"": ""complex"",
+  ""reason"": ""This ticket involves threat of legal action, mentions repeated billing issues with unauthorized charges, implies previous unsuccessful support interactions, and explicitly requests escalation - all requiring immediate senior review and careful handling to avoid further escalation.""
+}
+```"

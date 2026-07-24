@@ -1,0 +1,4 @@
+venv/
+.env
+echo ".DS_Store" >> .gitignore
+echo "__pycache__/" >> .gitignore
